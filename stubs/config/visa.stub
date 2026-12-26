@@ -3,7 +3,7 @@ to: config/visa.ts
 ---
 import { defineConfig } from '@c9up/visa/config'
 import { MemoryStore } from '@c9up/visa/stores/memory'
-import env from '#start/env'
+import env from '#start/env.js'
 
 export default defineConfig({
   /**
