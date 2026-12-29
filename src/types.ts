@@ -16,9 +16,7 @@ export type ClientAuthMethod =
 	| "none";
 
 export type GrantType =
-	| "authorization_code"
-	| "refresh_token"
-	| "client_credentials";
+	"authorization_code" | "refresh_token" | "client_credentials";
 
 /**
  * A registered application.
